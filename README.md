@@ -1,6 +1,6 @@
 # SAC-1027 on a 7-segment display
 
-A Logisim-evolution circuit that spells **SAC-1027** on a single 7-segment display, one character per clock cycle. (The "S" looks like a 5.)
+A Logisim-evolution circuit that spells **SAC-1027** on a single 7-segment display, one character per clock cycle. 
 
 ## How it works
 - A 3-bit ripple (asynchronous) up counter made from J-K flip-flops steps through 8 states.
